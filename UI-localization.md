@@ -20,3 +20,16 @@ Files may contains comments with semicolon (`;`). Examples:
 Language=Язык
 OutputDirectory=Папка для сохранения ;It is also a comment
 ```
+
+It\`s allowed to use line breaks and tabs (`\r`, `\n`, `\t`).
+```ini
+StingID=This is an example\r\nof multiline\r\nstring with\r\n\ttabulation
+```
+
+This message will looks as:
+```
+This is an example
+of multiline
+string with
+	tabulation
+```
