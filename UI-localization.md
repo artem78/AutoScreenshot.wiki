@@ -24,7 +24,7 @@ Fields in `info` section:
 - `LangCode` — [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code (2 letters) **(mandatory)**
 - `LangName` — Language name in English **(mandatory)** 
 - `LangNativeName` — Local language name *(not mandatory, but desirable)*
-- `AlternativeFor` — List of ISO 639-1 codes separated by comma. Used at program first run when there is no config file yet and program try to get system language. If there is no localization for system languge, but it mentioned in `AlternativeFor` field in any other language, alternative language will be used. (In the file example above, russian language (ru) will be used as alternative for belorussian (be) and ukrainian (uk)) *(not mandatory)*
+- `AlternativeFor` — List of ISO 639-1 codes separated by comma. Used at program first run when there is no config file yet and program try to get system language. If there is no localization for system language found, but it mentioned in `AlternativeFor` field in any other language, alternative language will be used. (In the file example above, russian language (ru) will be used as alternative for belorussian (be) and ukrainian (uk)) *(not mandatory)*
 - `Author` — Translator(s) name, will be shown in About window *(not mandatory)*
 
 Not mandatory fields may be skipped or contains empty values.
