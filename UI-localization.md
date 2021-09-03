@@ -29,7 +29,7 @@ Fields in `info` section:
 
 Not mandatory fields may be skipped or contains empty values.
 
-Files must be encoded in Unicode (UCS2-LE with BOM, **not to be confused with** UTF-8). Line endings is CR+LF (Windows style). Quotes over values is not needed. Example:
+Files must be encoded in UTF-8 without BOM *(up to 1.8 release Unicode was used)*. Line endings is CR+LF (Windows style). Quotes over values is not needed. Example:
 ```ini
 OpenDirectory="Открыть папку"     ;Wrong !!!
 OpenDirectory=Открыть папку       ;Good
