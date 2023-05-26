@@ -1,4 +1,4 @@
-This may be usefull if you have any problem and need help.
+This may be usefull if you have any problem and want to [get help](https://github.com/artem78/AutoScreenshot/issues/new?template=bug_report.md).
 
 To enable logging add to your `config.ini` file line `Logging=1` to `[main]` section.
 
@@ -8,7 +8,7 @@ Logging=1
 ```
 
 You can found both config and log files in:
-- **Portable version** - in the same dir where executable located
+- **Portable version** - the same directory where executable located
 - **Installed version**
   - **On Windows** - `C:/Users/<UserName>/AppData/Local/AutoScreenshot/`
   - **On Linux** - `/home/<UserName>/.config/AutoScreenshot/`
