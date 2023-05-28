@@ -7,7 +7,7 @@ To enable logging add to your `config.ini` file line `Logging=1` to `[main]` sec
 Logging=1
 ```
 
-You can found both config and log files in:
+You can found both `config.ini` and `log.txt` files in:
 - **Portable version** - the same directory where executable located
 - **Installed version**
   - **On Windows** - `C:/Users/<UserName>/AppData/Local/AutoScreenshot/`
