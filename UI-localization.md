@@ -57,9 +57,9 @@ string with
 
 # Key names in "Hotkeys" dialogs
 
-![](https://private-user-images.githubusercontent.com/8585304/575926844-747c3dfd-2220-4b1f-be72-614a21b524e5.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU4MTk4NTcsIm5iZiI6MTc3NTgxOTU1NywicGF0aCI6Ii84NTg1MzA0LzU3NTkyNjg0NC03NDdjM2RmZC0yMjIwLTRiMWYtYmU3Mi02MTRhMjFiNTI0ZTUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDQxMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA0MTBUMTExMjM3WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9NDFjYjE3YjcyZWZhN2Q5YzdiOTZkMGY2MWFlNTljZmM2NDBjNTM5MTdiYzBiMmQwZTc4NDBlNDU4MjZlN2ExMSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.20Zc2gLlCdviJyTmZklOY96tTHTFStW4XtWu7VOiQ7g)
+![](https://i.ibb.co/bj8h4PT8/2026-04-10-14-31-54.png)
 
-All keys may be translated if necessary. You should add to lang/*.ini file strings like
+All key names may be translated if necessary. You should add to lang/*.ini file strings like
 ```
 Key<IDENTIFIER>=Key name
 ```
@@ -69,18 +69,20 @@ Where `<IDENTIFIER>` — Alt/Ctrl/Shift or value from [this table](https://gist.
 Sample:
 ```
 ; === Key names ===
-KeyAlt=альт
-KeyCtrl=ктрл.
-KeyShift=шифт
+KeyAlt=Альт
+KeyCtrl=Контрл
+KeyShift=Шифт
 
-KeyDel=удалить
-KeyEsc=эскейп
-KeyEnter=Энтер
-KeyNumPlus=цифр. плюс
-KeyNum3=цифр. три
-KeyF1=эф один
+KeyDel=Удалить
+KeyLeft=Стрелка влево
+KeyRight=Стрелка вправо
+KeyUp=Стрелка вверх
+KeyDown=Стрелка вниз
+
+KeyNumPlus=+ (цифр. клавиша)
+KeyNum3=3 (цифр. клавиша)
 ```
 
-If key has no translation, default value will be used.
+There is no need to translate ALL keys. If any key has no translation, default value will be used automatically.
 
 See this as example - https://github.com/artem78/AutoScreenshot/blob/44e08f9eab5985e640da717834afae4dd0389f5d/lang/it.ini#L108-L165
