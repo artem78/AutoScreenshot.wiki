@@ -83,6 +83,6 @@ KeyNumPlus=+ (цифр. клавиша)
 KeyNum3=3 (цифр. клавиша)
 ```
 
-There is no need to translate ALL keys. If any key has no translation, default value will be used automatically.
+There is no need to translate ALL possible keys. If any key has no translation, default value will be used automatically.
 
 See this as example - https://github.com/artem78/AutoScreenshot/blob/44e08f9eab5985e640da717834afae4dd0389f5d/lang/it.ini#L108-L165
