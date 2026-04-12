@@ -67,7 +67,7 @@ Key<IDENTIFIER>=Key name
 Where `<IDENTIFIER>` — Alt/Ctrl/Shift or value from [this table](https://gist.github.com/artem78/fa5a72b570130e5ef78d14d6b4943d05#file-laz_key_ids-md) (second column)
 
 Sample:
-```
+```ini
 ; === Key names ===
 KeyAlt=Альт
 KeyCtrl=Контрл
