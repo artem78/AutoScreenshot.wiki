@@ -1,9 +1,14 @@
 Since v1.11 logging can be enabled. This may be usefull if you have any problem and want to [get help](https://github.com/artem78/AutoScreenshot/issues/new?template=bug_report.md).
 
-To enable logging add to your `config.ini` file line `Logging=1` to `[main]` section.
+To start logging just enable it in the main menu and restart the program.
+
+![alt](https://i.ibb.co/Q3fPWt8X/2026-09-10-11-57-02.png)
+
+Or just add to your `config.ini` file line `Logging=1` to `[main]` section.
 
 ```ini
 [main]
+....
 Logging=1
 ```
 
